@@ -8,7 +8,7 @@ If we list all the natural numbers below 10 that are multiples of 3 or 5, we get
 
 Finish the solution so that it returns the sum of all the multiples of 3 or 5 **below** the number passed in. 
 
-~~~if:c,cobol,commonlisp,cpp,csharp,dart,elixir,factor,fsharp,javascript,julia,kotlin,lua,nasm,php,prolog,python,raqcket,ruby,rust,shell,swift,typescript,vb
+~~~if:c,cobol,commonlisp,cpp,csharp,dart,elixir,factor,fsharp,javascript,julia,kotlin,lua,nasm,ocaml,php,prolog,python,raqcket,ruby,rust,shell,swift,typescript,vb
 Additionally, if the number is negative, return 0.
 ~~~
 
