@@ -10,6 +10,6 @@ For example, if we run 9119 through the function, 811181 will come out, because 
 
 Example #2: An input of 765 will/should return 493625 because 7<sup>2</sup> is 49, 6<sup>2</sup> is 36, and 5<sup>2</sup> is 25. (49-36-25)
 
-**Note:** The function accepts an integer and returns an integer.
+**Note:** The function accepts a non-negative integer and returns an integer.
 
 Happy Coding!
