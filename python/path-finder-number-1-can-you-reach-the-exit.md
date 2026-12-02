@@ -6,10 +6,10 @@ Completed on December 9, 2025 at 12:10:35 AM UTC
 
 ## Task
 
-~~~if-not:julia
+~~~if-not:julia,lua
 You are at position [0, 0] in maze NxN and you can **only** move in one of the four cardinal directions (i.e. North, East, South, West).  Return `true` if you can reach position [N-1, N-1] or `false` otherwise.
 ~~~
-~~~if:julia
+~~~if:julia,lua
 You are at position [1, 1] in maze NxN and you can **only** move in one of the four cardinal directions (i.e. North, East, South, West).  Return `true` if you can reach position [N, N] or `false` otherwise.
 ~~~
 
