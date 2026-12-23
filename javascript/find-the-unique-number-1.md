@@ -68,6 +68,13 @@ find_uniq(&[0.0, 0.0, 0.55, 0.0, 0.0]) // => 0.55
 findUniq([ 1, 1, 1, 2, 1, 1 ]) == 2
 findUniq([ 0, 0, 0.55, 0, 0 ]) == 0.55
 ```
+```shell
+STDIN :1 1 1 2 1 1
+STDOUT:2
+
+STDIN :0 0 0.55 0 0
+STDOUT:0.55
+```
 
 It’s guaranteed that array contains at least 3 numbers.
 
