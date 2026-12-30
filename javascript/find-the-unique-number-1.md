@@ -75,6 +75,10 @@ STDOUT:2
 STDIN :0 0 0.55 0 0
 STDOUT:0.55
 ```
+```crystal
+find_uniq([ 1, 1, 1, 2, 1, 1 ]) == 2
+find_uniq([ 0, 0, 0.55, 0, 0 ]) == 0.55
+```
 
 It’s guaranteed that array contains at least 3 numbers.
 
